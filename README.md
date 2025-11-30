@@ -54,6 +54,7 @@ Ollama-QnA-Chatbot/
 ├── app.py
 ├── requirements.txt
 ├── README.md
+├── .env
 └── .gitignore
 ```
 ---
@@ -78,6 +79,13 @@ source venv/bin/activate
 - 4️⃣ Install dependencies
 ```bash
 pip install -r requirements.txt
+```
+---
+🔐 Environment Variables (.env)
+
+Create a .env file in the project root
+```bash
+LANGCHAIN_API_KEY=your_langchain_api_key
 ```
 ---
 - ▶️ Running the App
